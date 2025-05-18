@@ -1,0 +1,243 @@
+[
+    {
+        "SKU": "9SX1000IM",
+        "descriptionLabel": "Eaton 9SX Marine UPS, 1000 VA, 900 W, Input: C14, Outputs: (6) C13, Tower",
+        "General specifications": {
+            "Product Name": "Eaton 9SX Marine UPS",
+            "Catalog Number": "9SX1000IM",
+            "UPC": "743172090904",
+            "Product Length/Depth": "38.7 cm",
+            "Product Height": "25.2 cm",
+            "Product Width": "16 cm",
+            "Product Weight": "15 kg",
+            "Compliances": "CE Marked TUV cULus Listed CSA 22.2 FCC part 15 Class B CISPR22 Class B",
+            "Certifications": "IEC/EN 62040-1 UL 1778 IEC/EN 62040-2 CE cULus Listed EAC DNV GL Certified"
+        },
+        "Additional specifications": {
+            "Construction type": "Free standing model",
+            "Package contents": "UPSQuickstart guide(2) IEC-IEC output cablesSerial cableUSB cable",
+            "Phase (output)": "1",
+            "Internal bypass": "Yes",
+            "Auto shutdown function": "Yes",
+            "Color": "Black",
+            "Efficiency at max. load": "89",
+            "Rack mounting kit": "No",
+            "Phase (input)": "1",
+            "Hot swap power": "No"
+        },
+        "Battery": {
+            "Battery type": "Sealed, lead-acid",
+            "Runtime graph": "View runtime graph",
+            "Battery replacement": "Hot-swappable internal batteries and extended battery modules (EBMs)",
+            "Battery quantity": "3",
+            "Battery management": "ABM & Temperature compensated charging method (user selectable)Automatic battery testDeep discharge protectionAutomatic recognition of external battery units",
+            "Battery rating": "12 V / 9 Ah",
+            "Extended battery capability": "Yes"
+        },
+        "Communications": {
+            "Includes network card": "No",
+            "Communication": "USB port (HID compliant)Serial port (RS232)Mini-terminal block for remote power offMini-terminal block for output relayDry contacts (2 outputs, 1 input, optocoupler, DB9)",
+            "Ethernet interface": "No",
+            "User interface": "Multilingual graphical LCD display",
+            "Potential free switch contact": "Yes",
+            "Expansion slots": "One slot for optional communication card",
+            "Software compatibility": "Eaton Intelligent Power Manager, Eaton Intelligent Power Protector"
+        },
+        "Electrical input": {
+            "Input connection": "C14",
+            "Input nominal voltage": "230V default (200/208/220/230/240V)",
+            "Nominal frequency": "50/60 Hz",
+            "Input power factor": ">.99",
+            "Input voltage range": "190-276 V (120 V-276 V with derating)",
+            "Input frequency range": "40-70 Hz"
+        },
+        "Electrical output": {
+            "Receptacle": "(6) C13",
+            "Voltage": "230V",
+            "Wattage": "900 W",
+            "Output power factor": "0.9",
+            "Output voltage range": "200/208/220/230/240 V +/- 2%",
+            "Output waveform": "Sine wave",
+            "Output nominal voltage": "230V default (200/208/220/230/240V)",
+            "Voltage distortion output (linear load) - max": "3",
+            "Feed type": "1",
+            "Topology": "Online/Double-conversion",
+            "VA rating": "1000 VA"
+        },
+        "Environmental": {
+            "Altitude": "3000 m",
+            "Noise level": "<41 dB at 1 meter",
+            "Temperature range": "0° to 40°C (32° to 104°F)",
+            "Relative humidity": "0-96% non-condensing"
+        },
+        "Brochures": [
+            "Eaton UPS and battery services - EN",
+            "Eaton UPS Services Quick Guide - EN"
+        ],
+        "Certification reports": [
+            "Eaton 9SX Marine UPS - DNV GL Certificate"
+        ],
+        "Manuals and user guides": [
+            "Eaton 9SX UPS - 0-6KVA - Installation and user manual",
+            "Eaton 9SX Marine 1-3kva UPS - QuickStart"
+        ],
+        "Technical data sheets": [
+            "Eaton 9SX Marine 1-3kva UPS - Datasheet"
+        ],
+        "Date": "Thu Nov 13 2025"
+    },
+    {
+        "SKU": "9SX3000IM",
+        "descriptionLabel": "Eaton 9SX Marine UPS, 3000 VA, 2700 W, Input: C20, Outputs: (8) C13, (1) C19, Tower",
+        "General specifications": {
+            "Product Name": "Eaton 9SX Marine UPS",
+            "Catalog Number": "9SX3000IM",
+            "UPC": "743172091024",
+            "Product Length/Depth": "41.2 cm",
+            "Product Height": "34.6 cm",
+            "Product Width": "21.4 cm",
+            "Product Weight": "34 kg",
+            "Compliances": "CE Marked TUV cULus Listed CSA 22.2 FCC part 15 Class B CISPR22 Class B",
+            "Certifications": "IEC/EN 62040-1 UL 1778 IEC/EN 62040-2 CE cULus Listed EAC DNV GL Certified"
+        },
+        "Additional specifications": {
+            "Construction type": "Free standing model",
+            "Package contents": "UPSQuickstart guide(2) IEC-IEC output cablesSerial cableUSB cable",
+            "Phase (output)": "1",
+            "Internal bypass": "Yes",
+            "Auto shutdown function": "Yes",
+            "Color": "Black",
+            "Efficiency at max. load": "92.4",
+            "Rack mounting kit": "No",
+            "Phase (input)": "1",
+            "Hot swap power": "No"
+        },
+        "Battery": {
+            "Battery type": "Sealed, lead-acid",
+            "Runtime graph": "View runtime graph",
+            "Battery replacement": "Hot-swappable internal batteries and extended battery modules (EBMs)",
+            "Battery quantity": "8",
+            "Battery management": "ABM & Temperature compensated charging method (user selectable)Automatic battery testDeep discharge protectionAutomatic recognition of external battery units",
+            "Battery rating": "12 V / 9 Ah",
+            "Extended battery capability": "Yes"
+        },
+        "Communications": {
+            "Includes network card": "No",
+            "Communication": "USB port (HID compliant)Serial port (RS232)Mini-terminal block for remote power offMini-terminal block for output relayDry contacts (2 outputs, 1 input, optocoupler, DB9)",
+            "Ethernet interface": "No",
+            "User interface": "Multilingual graphical LCD display",
+            "Potential free switch contact": "Yes",
+            "Expansion slots": "One slot for optional communication card",
+            "Software compatibility": "Eaton Intelligent Power Manager, Eaton Intelligent Power Protector"
+        },
+        "Electrical input": {
+            "Input connection": "C20",
+            "Input nominal voltage": "230V default (200/208/220/230/240V)",
+            "Nominal frequency": "50/60 Hz",
+            "Input power factor": ">.99",
+            "Input cord length": "1.8m",
+            "Input voltage range": "200-276 V (140 V-276 V with derating)",
+            "Input frequency range": "40-70 Hz"
+        },
+        "Electrical output": {
+            "Receptacle": "(8) C13, (1) C19",
+            "Voltage": "230V",
+            "Wattage": "2700 W",
+            "Output power factor": "0.9",
+            "Output voltage range": "200/208/220/230/240 V +/- 2%",
+            "Output waveform": "Sine wave",
+            "Output nominal voltage": "230V default (200/208/220/230/240V)",
+            "Voltage distortion output (linear load) - max": "3",
+            "Feed type": "1",
+            "Topology": "Online/Double-conversion",
+            "VA rating": "3000 VA"
+        },
+        "Environmental": {
+            "Altitude": "3000 m",
+            "Noise level": "<45 dB at 1 meter",
+            "Temperature range": "0° to 40°C (32° to 104°F)",
+            "Relative humidity": "0-96% non-condensing"
+        },
+        "Brochures": [
+            "Eaton UPS and battery services - EN",
+            "Eaton UPS Services Quick Guide - EN"
+        ],
+        "Certification reports": [
+            "Eaton 9SX Marine UPS - DNV GL Certificate"
+        ],
+        "Manuals and user guides": [
+            "Eaton 9SX UPS - 0-6KVA - Installation and user manual",
+            "Eaton 9SX Marine 1-3kva UPS - QuickStart"
+        ],
+        "Technical data sheets": [
+            "Eaton 9SX Marine 1-3kva UPS - Datasheet"
+        ],
+        "Date": "Thu Nov 13 2025"
+    },
+    {
+        "SKU": "9SXIK1KI",
+        "descriptionLabel": "Eaton 9SX Marine, 1000i, Installation kit (Vibration dampers)",
+        "General specifications": {
+            "Product Name": "Eaton 9SX Marine Accessory Installation kit",
+            "Catalog Number": "9SXIK1KI",
+            "EAN": "3553340586033",
+            "Product Length/Depth": "37 cm",
+            "Product Height": "8 cm",
+            "Product Width": "44 cm",
+            "Product Weight": "3.6 kg",
+            "Warranty": "2 year",
+            "Certifications": "IEC/EN 62040-1"
+        },
+        "Additional specifications": {
+            "Rack mounting kit": "No",
+            "Type of Accessory": "Other"
+        },
+        "Manuals and user guides": [
+            "Eaton 9SX UPS - 0-6KVA - Installation and user manual"
+        ],
+        "Date": "Thu Nov 13 2025"
+    },
+    {
+        "SKU": "9SXIK3KI",
+        "descriptionLabel": "Eaton 9SX Marine, 3000i, Installation kit (Vibration dampers)",
+        "General specifications": {
+            "Product Name": "Eaton 9SX Marine Accessory Installation kit",
+            "Catalog Number": "9SXIK3KI",
+            "EAN": "3553340586040",
+            "Product Length/Depth": "37 cm",
+            "Product Height": "8 cm",
+            "Product Width": "44 cm",
+            "Product Weight": "4.8 kg",
+            "Warranty": "2 year",
+            "Certifications": "IEC/EN 62040-1"
+        },
+        "Additional specifications": {
+            "Type of Accessory": "Other"
+        },
+        "Manuals and user guides": [
+            "Eaton 9SX UPS - 0-6KVA - Installation and user manual"
+        ],
+        "Date": "Thu Nov 13 2025"
+    },
+    {
+        "SKU": "9SXMF3KI",
+        "descriptionLabel": "Eaton 9SX Marine filter (EMC)",
+        "General specifications": {
+            "Product Name": "Eaton 9SX Accessory Marine Filter",
+            "Catalog Number": "9SXMF3KI",
+            "UPC": "786689055325",
+            "Product Length/Depth": "59 cm",
+            "Product Height": "19 cm",
+            "Product Width": "33 cm",
+            "Product Weight": "4 kg",
+            "Warranty": "2 year",
+            "Compliances": "Contact Manufacturer CE Marked",
+            "Certifications": "IEC/EN 62040-1 IEC/EN 62040-2 CE EAC DNV GL Certified"
+        },
+        "Additional specifications": {
+            "Used with": "9SX",
+            "Type of Accessory": "Other"
+        },
+        "Date": "Thu Nov 13 2025"
+    }
+]
